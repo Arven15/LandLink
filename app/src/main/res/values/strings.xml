@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">LandLink</string>
+    <string-array name="title_status_options">
+        <item>Select Title Status</item>
+        <item>Clean Title (TCT/OCT)</item>
+        <item>Mother Title Only</item>
+        <item>Tax Declaration Only</item>
+        <item>Under Process</item>
+    </string-array>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string-array name="land_types">
+        <item>All</item>
+        <item>Residential</item>
+        <item>Agricultural</item>
+        <item>Commercial</item>
+        <item>Industrial</item>
+    </string-array>
+</resources>

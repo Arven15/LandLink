@@ -1,0 +1,115 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Back Button at the Top -->
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginBottom="8dp"
+            android:src="@drawable/ic_arrow_back"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Go Back"
+            app:tint="#000000" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Edit Land Image"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <ImageView
+            android:id="@+id/ivEditPreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:background="#DDDDDD"/>
+
+        <Button
+            android:id="@+id/btnEditImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Change Land Photo" />
+
+        <!-- Document Vault Section for TCT and Tax Dec -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Legal Documents (TCT &amp; Tax Dec)"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+                <ImageView
+                    android:id="@+id/ivEditTCT"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:background="#EEEEEE"
+                    android:scaleType="centerCrop"/>
+                <Button
+                    android:id="@+id/btnEditTCT"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Update TCT" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+                <ImageView
+                    android:id="@+id/ivEditTaxDec"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:background="#EEEEEE"
+                    android:scaleType="centerCrop"/>
+                <Button
+                    android:id="@+id/btnEditTaxDec"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Update Tax Dec" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <EditText android:id="@+id/etEditTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Title" android:layout_marginTop="10dp"/>
+        <EditText android:id="@+id/etEditPrice" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Price" android:inputType="numberDecimal"/>
+        <EditText android:id="@+id/etEditLotSize" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Lot Size" android:inputType="numberDecimal"/>
+        <EditText android:id="@+id/etEditLocation" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Location"/>
+        <EditText android:id="@+id/etEditDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Description" android:lines="3"/>
+
+        <org.osmdroid.views.MapView
+            android:id="@+id/mapEdit"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="10dp" />
+
+        <Button android:id="@+id/btnUpdateProperty" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Save All Changes" android:backgroundTint="#2E7D32" android:textColor="#FFF" android:layout_marginTop="10dp"/>
+        <Button android:id="@+id/btnDeleteProperty" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Delete Listing" android:backgroundTint="#C62828" android:textColor="#FFF"/>
+
+    </LinearLayout>
+</ScrollView>

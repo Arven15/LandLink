@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <!-- Role Label (e.g., ADMIN or BUYER) -->
+    <TextView
+        android:id="@+id/tvRoleLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BUYER"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:textColor="#757575"
+        android:layout_marginBottom="2dp"
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/tvReceivedMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="#E0E0E0"
+        android:padding="12dp"
+        android:text="Incoming Message"
+        android:textColor="#000000"
+        android:textSize="16sp" />
+</LinearLayout>

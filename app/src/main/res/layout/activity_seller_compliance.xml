@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Complete Seller Verification"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Section 1: Legal & Compliance -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="8dp"
+            android:layout_marginBottom="16dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Legal Declarations"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <CheckBox
+                    android:id="@+id/cbOwnership"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="I certify I am the legal owner or authorized representative (SPA)." />
+
+                <CheckBox
+                    android:id="@+id/cbAntiFraud"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="I understand misrepresentation leads to a permanent ban." />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Section 2: Gatekeeper Questionnaire -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Property Status"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerTitleStatus"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:entries="@array/title_status_options"
+            android:background="@android:drawable/btn_dropdown"
+            android:layout_marginBottom="12dp"/>
+
+        <CheckBox
+            android:id="@+id/cbMortgaged"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Is this land currently mortgaged/collateral?" />
+
+        <CheckBox
+            android:id="@+id/cbRightOfWay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Does the property have a direct Right of Way?" />
+
+        <!-- Section 3: Identity Verification (KYC) -->
+        <Button
+            android:id="@+id/btnUploadID"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload Government ID"
+            android:layout_marginTop="16dp"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+
+        <ImageView
+            android:id="@+id/ivIdPreview"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:scaleType="centerInside"
+            android:visibility="gone"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnSubmitVerification"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Submit &amp; Proceed to Listing"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#2E7D32"/>
+
+    </LinearLayout>
+</ScrollView>

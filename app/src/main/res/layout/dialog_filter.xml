@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Land Type" android:textStyle="bold"/>
+        <Spinner android:id="@+id/spFilterType" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:entries="@array/land_types" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Location" android:textStyle="bold" android:layout_marginTop="10dp"/>
+        <EditText android:id="@+id/etFilterLocation" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="e.g. Cavite" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Price Range (₱)" android:textStyle="bold" android:layout_marginTop="10dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <EditText android:id="@+id/etMinPrice" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:hint="Min" android:inputType="number" />
+            <EditText android:id="@+id/etMaxPrice" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:hint="Max" android:inputType="number" />
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Lot Size (sqm)" android:textStyle="bold" android:layout_marginTop="10dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <EditText android:id="@+id/etMinLotSize" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:hint="Min" android:inputType="number" />
+            <EditText android:id="@+id/etMaxLotSize" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:hint="Max" android:inputType="number" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
